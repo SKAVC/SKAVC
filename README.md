@@ -1,1 +1,1 @@
-<a href="https://skavc.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="kerim-duragan.webp"><img src="kerim.webp" width="100%" alt="Kerim AVCI, Bilgisayar Programcılığı öğrencisi. Tanıtım sayfasını açın ve soru sorun."></picture></a>
+<a href="https://skavc.github.io/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="diller-duragan.webp"><img src="diller.webp" width="100%" alt="KERIM AVCI, Bilgisayar Programcılığı öğrencisi. Python, JavaScript, HTML, CSS ve SQLite. Tanıtım sayfasını açın ve soru sorun."></picture></a>

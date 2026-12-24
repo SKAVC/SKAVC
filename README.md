@@ -6,7 +6,7 @@
 
 <a href="https://skavc.github.io/ogrenci-portali-tanitim/"><img src="proje.png" width="100%" alt="Öğrenci Portalı tanıtım sayfası: baykuş maskotun çevresinde beş ajan"></a>
 
-**[Projeyi gezin](https://skavc.github.io/ogrenci-portali-tanitim/)**
+**[Siteyi gezin](https://skavc.github.io/ogrenci-portali-tanitim/gez/)** (yedi kullanıcının gözünden, ekran görüntüleriyle) ya da [tanıtım sayfasını açın](https://skavc.github.io/ogrenci-portali-tanitim/).
 
 - **Sunucu ve ajanlar:** Python, FastAPI, Pydantic, SQLite
 - **Yapay zekâ:** Qwen, Ollama ile bilgisayarın kendisinde

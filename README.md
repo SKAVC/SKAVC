@@ -8,11 +8,9 @@
 
 **[Projeyi gezin](https://skavc.github.io/ogrenci-portali-tanitim/)**
 
-| | |
-|---|---|
-| **Sunucu ve ajanlar** | Python, FastAPI, Pydantic, SQLite |
-| **Yapay zekâ** | Qwen, Ollama ile yerelde |
-| **Arayüz** | JavaScript, Tailwind CSS |
-| **Test** | pytest, 1121 otomatik test |
+- **Sunucu ve ajanlar:** Python, FastAPI, Pydantic, SQLite
+- **Yapay zekâ:** Qwen, Ollama ile bilgisayarın kendisinde
+- **Arayüz:** JavaScript, Tailwind CSS
+- **Test:** pytest, 1121 otomatik test
 
 Kaynak kod özel depoda duruyor. İş görüşmesinde ya da değerlendirmede birlikte inceleyebiliriz.
